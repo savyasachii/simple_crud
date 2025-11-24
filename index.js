@@ -33,5 +33,5 @@ app.delete("/items",(req,res)=>{
     res.json({message:"item deleted"});
     
 })
-port=5000;
+port=5050;
 app.listen(port,() => console.log(`Server running on port ${port}`));
